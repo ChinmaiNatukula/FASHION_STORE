@@ -1,4 +1,4 @@
-# 👗 ELAN – Women's Fashion Store
+  Women's Fashion Store
 
 ### A Premium Women's Fashion E-Commerce Frontend Application
 
